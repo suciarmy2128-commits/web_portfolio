@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Suci Lestari</title>
+    <!-- Font Mewah & Modern -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Teks Berjalan Atas -->
+    <div class="running-bar">
+        <div class="running-text">
+            ✦ OFFICIAL PORTFOLIO OF SUCI LESTARI • NIM: H1101261082 • INFORMATION SYSTEMS - FMIPA UNTAN • "NO EFFORT EVER BETRAYS THE RESULT" ✦
+        </div>
+    </div>
+
+    <!-- Navigasi & Tombol Ganti Bahasa -->
+    <nav>
+        <div class="logo">SUCI<span>.LESTARI</span></div>
+        <ul class="nav-links">
+            <li><a href="#biodata" data-en="Personal Profile" data-id="Data Diri">Personal Profile</a></li>
+            <li><a href="#education" data-en="Education" data-id="Pendidikan">Education</a></li>
+            <li><a href="#materials" data-en="Course Materials" data-id="Keterangan Materi">Course Materials</a></li>
+        </ul>
+        <button id="langToggle" class="lang-btn" onclick="toggleLanguage()">🌐 EN / ID</button>
+    </nav>
+
+    <!-- Bagian Utama (Hero) -->
+    <header class="hero">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            
+            <!-- Foto Profil Berbingkai Emas -->
+            <div class="profile-frame">
+                <img src="foto-suci.jpg" alt="Suci Lestari" class="profile-img" onerror="this.src='https://ui-avatars.com'">
+            </div>
+
+            <span class="badge-gold">STUDENT ID • H1101261082</span>
+            <h1 class="shimmer-text">Suci Lestari</h1>
+            <div class="typing-box">
+                <span id="typing-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="motto" data-en="“No effort ever betrays the result”" data-id="“Tiada usaha yang mengkhianati hasil”">
+                “No effort ever betrays the result”
+            </p>
+            <div class="hero-actions">
+                <a href="mailto:H1101261082@student.untan.ac.id" class="btn-gold">
+                    ✉️ H1101261082@student.untan.ac.id
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bagian Biodata -->
+    <section id="biodata" class="container reveal">
+        <h2 class="section-title" data-en="Personal <span>Biography</span>" data-id="Profil & <span>Data Diri</span>">
+            Personal <span>Biography</span>
+        </h2>
+        <div class="grid">
+            <div class="card">
+                <span class="label" data-en="Full Name" data-id="Nama Lengkap">Full Name</span>
+                <strong>Suci Lestari</strong>
+            </div>
+            <div class="card">
+                <span class="label" data-en="Student ID (NIM)" data-id="NIM">Student ID (NIM)</span>
+                <strong>H1101261082</strong>
+            </div>
+            <div class="card">
+                <span class="label" data-en="Faculty" data-id="Fakultas">Faculty</span>
+                <strong data-en="Faculty of Mathematics and Natural Sciences (FMIPA)" data-id="Fakultas Matematika dan Ilmu Pengetahuan Alam">
+                    Faculty of Mathematics and Natural Sciences (FMIPA)
+                </strong>
+            </div>
+            <div class="card">
+                <span class="label" data-en="Major / Study Program" data-id="Jurusan">Major / Study Program</span>
+                <strong data-en="Information Systems" data-id="Sistem Informasi">Information Systems</strong>
+            </div>
+            <div class="card">
+                <span class="label" data-en="Place & Date of Birth" data-id="Tempat, Tanggal Lahir">Place & Date of Birth</span>
+                <strong data-en="Tapang Dulang, February 21, 2008" data-id="Tapang Dulang, 21 Februari 2008">
+                    Tapang Dulang, February 21, 2008
+                </strong>
+            </div>
+            <div class="card">
+                <span class="label" data-en="Talents & Hobbies" data-id="Bakat & Hobi">Talents & Hobbies</span>
+                <strong data-en="Traveling & Cooking" data-id="Jalan dan Masak">Traveling & Cooking</strong>
+            </div>
+            <div class="card full-span">
+                <span class="label" data-en="University Email Account" data-id="Akun Email">University Email Account</span>
+                <strong><a href="mailto:H1101261082@student.untan.ac.id" class="email-link">H1101261082@student.untan.ac.id</a></strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Riwayat Pendidikan -->
+    <section id="education" class="container reveal" style="padding-top: 0;">
+        <h2 class="section-title" data-en="Educational <span>Background</span>" data-id="Riwayat <span>Pendidikan</span>">
+            Educational <span>Background</span>
+        </h2>
+        <div class="grid">
+            <div class="card center">
+                <span class="edu-badge" data-en="Elementary School" data-id="Sekolah Dasar">Elementary School</span>
+                <h3>SD 75 Tapang Dulang</h3>
+            </div>
+            <div class="card center">
+                <span class="edu-badge" data-en="Junior High School" data-id="Sekolah Menengah Pertama">Junior High School</span>
+                <h3>SMP Negeri 1 Meliau</h3>
+            </div>
+            <div class="card center">
+                <span class="edu-badge" data-en="Senior High School" data-id="Sekolah Menengah Atas">Senior High School</span>
+                <h3>SMA Negeri 1 Meliau</h3>
+            </div>
+            <div class="card center">
+                <span class="edu-badge" data-en="University" data-id="Perguruan Tinggi">University</span>
+                <h3>Universitas Tanjungpura</h3>
+        </div>
+    </section>
+
+    <!-- Bagian Keterangan Materi -->
+    <section id="materials" class="container reveal" style="padding-top: 0;">
+        <h2 class="section-title" data-en="Course <span>Materials</span>" data-id="Keterangan <span>Materi</span>">
+            Course <span>Materials</span>
+        </h2>
+
+        <!-- Tombol Filter Partisi -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterMateri('all', this)">Semua Materi</button>
+            <button class="filter-btn" onclick="filterMateri('partisi1', this)">Partisi 1</button>
+            <button class="filter-btn" onclick="filterMateri('partisi2', this)">Partisi 2</button>
+        </div>
+
+        <!-- PARTISI 1 -->
+        <div id="partisi1" class="partisi-group">
+            <div class="partisi-title">Partisi 1</div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Materi 1 : Tentang HMSI</h3>
+                    <div class="narsum">Narsum : Nabil Nur Fauzan</div>
+                    <p>HMSI atau Himpunan Mahasiswa Sistem Informasi yang dibentuk pada <strong>23 Juli 2016</strong>.</p>
+                    <p style="margin-top: 0.6rem;">Menjadi sarana komunikatif, akomodatif, dan penyambungan akademik dan non-akademik. Menyalurkan informasi tentang lomba-lomba dan Seminar IT.</p>
+                    <div class="sub-box">
+                        <strong>Visi dan Misi:</strong><br>
+                        Mewujudkan mahasiswa Sistem Informasi MIPA yang inovatif, dan adaptif.
+                    </div>
+
+                        <div class="narsum">Narsum : Syukri Mar'am</div>
+                    <p>Kaderisasi adalah proses pembinaan, pelatihan, pembentukan karakter bagi mahasiswa baru atau anggota muda agar siap menjadi penerus kepengurusan organisasi.</p>
+                    <p style="margin-top: 0.6rem;">Menjadi sarana komunikatif, akomodatif, dan penyambungan akademik dan non-akademik. Menyalurkan informasi tentang lomba-lomba dan Seminar IT.</p>
+                    <div class="sub-box">Menjadi arah dan orientasi berorganisasi, menjadi wadah bertumbuh untuk mengasah potensi, serta menjaga nilai-nilai positif himpunan
+                       </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Materi 2 : Sistem Informasi</h3>
+                    <div class="narsum">Narsum : Devi Gusmita,S.Kom.,M.Kom.</div>
+                    <p>Sistem Informasi merupakan hubungan antara <strong>Teknologi, Manajemen dan Bisnis</strong>.</p>
+                    <p style="margin-top: 0.6rem;">Etika dalam berkomunikasi di lingkungan perkuliahan yaitu dengan memperhatikan sopan santun dalam menyampaikan suatu gagasan, serta memperhatikan etika waktu dengan berkomunikasi pada jam kerja.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTISI 2 -->
+        <div id="partisi2" class="partisi-group">
+            <div class="partisi-title">Partisi 2</div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Materi 1 : Public Speaking</h3>
+                    <div class="narsum">Narsum : Irwansyah</div>
+                    <p>Public speaking adalah suatu teknik untuk memengaruhi pendengar di depan khalayak ramai atau di depan umum.</p>
+                    <p style="margin-top: 0.6rem;">Dengan menjaga penampilan yang rapi, tata bahasa yang terstruktur, kontak mata yang dijaga kepada audiens. Gesture saat berbicara juga sangat penting agar audiens menjadi nyaman menerima dan mempercayai materi yang disampaikan pembicara.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Materi 2 : Psikologi</h3>
+                    <div class="narsum">Narsum : Fitri</div>
+                    <p>Pentingnya menjaga kesehatan psikologi terutama pada mahasiswa saat masa transisi dari bangku pendidikan tingkat SMA ke perkuliahan. Karena budaya pembelajarannya sangat berbeda, sehingga mahasiswa sangat mungkin mengalami stres karena tekanan besar yang didapat ketika perkuliahan.</p>
+                    <div class="sub-box">
+                        <strong>Mengenal diri lebih dalam dengan cara menulis hal-hal yang dialami melalui Kompas Jiwa dengan poin-poin:</strong>
+                        <ol class="kompas-list">
+                            <li>Titik Balik</li>
+                            <li>Modal Awal</li>
+                            <li>Celah Pertumbuhan</li>
+                            <li>Potensi Diri</li>
+                            <li>Arah Hidup</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sistem Informasi. Universitas Tanjungpura.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
